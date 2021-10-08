@@ -14,4 +14,4 @@
 * Users will be able to create reviews
 * Users will be able to delete reviews
 
-### More features planned!
+**More features planned!**
